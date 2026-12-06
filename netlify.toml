@@ -1,0 +1,3 @@
+# Netlify 設定：ビルドは不要。public フォルダをそのまま公開します。
+[build]
+  publish = "public"
