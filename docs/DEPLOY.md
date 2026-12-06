@@ -19,7 +19,7 @@
 ## 1. GitHub にアップロードする
 
 1. https://github.com にログインし、右上の「＋」→「New repository」。
-2. Repository name：`slot-quest`。公開設定は **Private（非公開）** を推奨。「Create repository」。
+2. Repository name：`slot-quest-game`。公開設定は **Public（公開）**。（Netlify の無料プランでは、非公開リポジトリに更新できるのは登録した1アカウントだけで、別アカウントからの更新はビルドが止まるためです。企画書などの非公開の資料は、このリポジトリに入れないでください。）「Create repository」。
 3. 作成後の画面で「uploading an existing file」のリンクをクリック。
 4. ZIP を解凍し、**中身（`public`・`gas`・`docs`・`netlify.toml`・`README.md`）をまとめてドラッグ**してアップロード。
 5. 下の「Commit changes」を押す。
@@ -90,6 +90,7 @@ iPhone では、ブラウザのデータが消えることがあります。**�
 | 「オフライン」「同期エラー」 | GAS のURLが `/exec` で終わっているか。デプロイの「アクセスできるユーザー」が「全員」か。 |
 | `UNAUTHORIZED` | 端末の保存が古い／別の端末で復元した。設定から引き継ぎコードで復元し直す。 |
 | `REVISION_CONFLICT` | 別の端末で先に進んでいる。画面の「データの選択」で、どちらを使うか選ぶ。 |
+| 「Unrecognized Git contributor」でビルドが失敗する | 非公開リポジトリを、Netlify に登録した GitHub アカウント以外から更新している。リポジトリを Public にするか、登録したアカウントで更新する。 |
 | 画面が古いまま | `sw.js` の `VERSION` を上げる。ホーム画面のアプリは一度閉じて開き直す。 |
 | GAS を直したのに反映されない | 「新しいデプロイ」ではなく「デプロイを管理」から**新バージョン**にする。 |
 
